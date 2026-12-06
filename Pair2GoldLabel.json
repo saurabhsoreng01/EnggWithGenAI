@@ -1,0 +1,28 @@
+{
+  "pair_id": "soreng-pair2",
+  "domain": "astronomy / cosmology",
+  "paper_a": {
+    "title": "Marginal evidence for cosmic acceleration from Type Ia supernovae",
+    "authors": "J. T. Nielsen, A. Guffanti, S. Sarkar",
+    "year": 2016,
+    "doi_or_url": "https://arxiv.org/abs/1506.01354 (v3, 17 Oct 2016)"
+  },
+  "paper_b": {
+    "title": "Is the expansion of the universe accelerating? All signs point to yes",
+    "authors": "D. Rubin, B. Hayden",
+    "year": 2016,
+    "doi_or_url": "https://arxiv.org/abs/1610.08972 (v3, 19 Dec 2016)"
+  },
+  "conflicting_claim": "The Type Ia supernova (JLA) data give only marginal evidence (about 3 sigma or less) for accelerating cosmic expansion",
+  "conflict_type": "methodological_disagreement",
+  "evidence_a": {
+    "Abstract" :"To accomodate model comparison, previous work14–16 has introduced likelihood maximisation. In this work we present an improved maximum likelihood analysis, finding rather diﬀerent results.",
+    "Discussion":"We have confirmed this by a rigorous statistical analysis, using the JLA catalogue of 740 SN Ia processed by the SALT2 method. We find marginal (i.e. 3σ) evidence for the widely accepted claim that the expansion of the universe is presently accelerating3; In any case, both of these are geometric rather than dynamical measures and do not provide compelling direct evidence for a cosmological constant — rather its value is inferred from the assumed ‘cosmic sum rule’: ΩΛ = 1−Ωm + Ωk."
+  },
+  "evidence_b": {
+    "Abstract": "The first compelling evidence for the acceleration came in the late 1990’s, when two independent teams studying type Ia supernovae discovered that distant SNe Ia were dimmer than expected.; Here we demonstrate errors in that analysis which reduce the acceleration significance from SNe Ia, and further demonstrate that conservative constraints on the curvature or matter density of the universe increase the significance even more",
+    "REDSHIFT-DEPENDENT DISTRIBUTIONS": "The statistical significance of the acceleration increases to 4.2σ, and 11.2σ assuming a flat universe (see Figures 2, 3, right panels)",
+    "Discussion":"In order to claim that the evidence for acceleration is “marginal,” it is necessary to fully reject all measurements of the curvature of the universe, the basic contraints on the matter density of the universe, and other cosmological datasets."
+  },
+  "Explanation": "Paper A claims that the evidence of an accelerating universe is only marginal and Paper B shows that the evidence is quite significant. These differences arise from the modelling assumptions and not from different data" 
+}
