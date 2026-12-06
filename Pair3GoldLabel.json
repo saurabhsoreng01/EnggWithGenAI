@@ -1,0 +1,31 @@
+{
+  "pair_id": "soreng-pair3",
+  "domain": "psychology / statistics",
+  "paper_a": {
+    "title": "The Hot Hand in Basketball: On the Misperception of Random Sequences",
+    "authors": "Thomas Gilovich, Robert Vallone, Amos Tversky",
+    "year": 1985,
+    "doi_or_url": "Cognitive Psychology 17, 295-314. https://home.cs.colorado.edu/~mozer/Teaching/syllabi/7782/readings/gilovich%20vallone%20tversky.pdf"
+  },
+  "paper_b": {
+    "title": "Surprised by the Hot Hand Fallacy? A Truth in the Law of Small Numbers",
+    "authors": "Joshua B. Miller, Adam Sanjurjo",
+    "year": 2018,
+    "doi_or_url": "https://arxiv.org/abs/1902.01265 (Econometrica 86(6), 2019-2047)"
+  },
+  "conflicting_claim": "Basketball players have a hot hand: the probability of a hit is higher after a streak of hits than after a streak of misses (A: no such effect exists and the belief in it is a cognitive illusion)",
+  "conflict_type": "contradictory_results",
+  "evidence_a": {
+    "Section 1": "The belief in “the hot hand” and in “streak shooting” is shared by basketball players, coaches, and fans, and it appears to affect the selection of plays and the choice of players.;it induces a belief that the probability of heads is greater after a long sequence of tails than after a long sequence of heads-this is the notorious gambler’s fallacy",
+    "Study 1": "our survey revealed that basketball fans believe in “streak shooting.” It remains to be seen whether basketball players actually shoot in streaks.",
+    "Study 2": "A comparison of the observed and expected number of runs did not provide any basis for rejecting the null hypothesis (t (726) < 1).",
+    "Test of stationary": "No player’s Lexis ratio was significantly greater than 1, indicating that variations in shooting percentages across games do not deviate from their overall shooting percentage enough to produce significantly more hot (or cold) nights than expected by chance."
+  },
+  "evidence_b": {
+    "Abstract":"The magnitude of this streak selection bias generally decreases as the sequence gets longer, but increases in streak length, and remains substantial for a range of sequence lengths often used in empirical work. ; Upon correcting for the bias we find that the long-standing conclusions of the canonical study are reversed.",
+    "Introduction":"We observe that the canonical study in the influential hot hand fallacy literature,2 Gilovich, Vallone, and Tversky (1985), along with replications, have mistakenly employed a biased selection procedure that is analogous to Jack’s.",
+    "GVT Analysis": "GVT’s paired t-test finds the diﬀerence to be statistically indistinguishable from zero, and we replicate this result (p=.49).",
+    "Table 2": " the diﬀerence between the average proportion of +4 percentage points observed by GVT is actually +12 percentage points higher than the diﬀerence that would be expected from a Bernoulli i.i.d. shooter. Thus, the bias has long disguised evidence in GVT’s data that may well indicate hot hand shooting"
+  },
+  "explanation": "Paper A claims that the hot hand fallacy is a myth and illusions, where as Paper B does analysis of the claim and concludes that it does exist. This difference is due to the flaws explained in A’s statistical testing"  
+}
