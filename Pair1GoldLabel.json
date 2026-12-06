@@ -1,0 +1,32 @@
+{
+    "pair_id": "soreng-pair1",
+    "domain": "economics",
+    "paper_a": {
+        "title": "Growth in a Time of Debt",
+        "authors": "Carmen M. Reinhart, Kenneth S. Rogoff",
+        "year": 2010,
+        "doi_or_url": "https://www.nber.org/papers/w15639 (NBER Working Paper 15639)"
+    },
+    "paper_b": {
+        "title": "Does High Public Debt Consistently Stifle Economic Growth? A Critique of Reinhart and Rogoff",
+        "authors": "Thomas Herndon, Michael Ash, Robert Pollin",
+        "year": 2013,
+        "doi_or_url": "https://peri.umass.edu/publication/does-high-public-debt-consistently-stifle-economic-growth-a-critique-of-reinhart-and-rogoff/"
+    },
+    "conflicting_claim": "Average real GDP growth in advanced economies falls sharply (to about -0.1 percent) when public debt exceeds 90 percent of GDP",
+    "conflict_type": "replication_failure",
+    "evidence_a": {
+        "Introduction": "When gross external debt reaches 60 percent of GDP, annual growth declines by about two percent; for levels of external debt in excess of 90 percent of GDP, growth rates are roughly cut in half;",
+        "Section III.A": "it is evident that there is no obvious link between debt and growth until public debt reaches a threshold of 90 percent.",
+        "Table 1": "Which shows : 20 advanced economies, 1946-2009. Average real GDP growth is 4.1 / 2.8 / 2.8 percent for debt/GDP below 30 / 30-60 / 60-90 percent but -0.1 percent above 90 percent (median 1.6 percent); 96 of 1186 observations are in the top band.”"
+    },
+    "evidence_b": {
+        "Introduction": "public debt-to-GDP ratio of over 90 percent is actually 2.2 percent, not −0.1 percent as RR claims.",
+        "Section 2 (Replication)": {
+            "Data Exclusion":"RR designates 1946–2009 as the period of analysis of the post-war advanced economies with table notes indicating gaps or other unavailability of the data.",
+            "Code Error":"A coding error in the RR working spreadsheet entirely excludes five countries, Australia, Austria, Belgium, Canada, and Denmark, from the analysis."
+        },
+        "Table 3": "equal weighting by country, so New Zealand's single year at -7.6 percent counts as much as the UK's 19 years. Corrected average growth above 90 percent is 2.2 percent, not -0.1 "
+    },
+    "explanation": "Paper B states that the calculations done by Paper A are incorrect due to coding error, selective exclusion of data and unconventional country weighting. Therefore, the relationship established between GDP and debt is not right."
+}
